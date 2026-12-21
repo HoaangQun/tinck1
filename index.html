@@ -4030,7 +4030,7 @@ function validatePasswordRules(pw) {
     }
 
     if (!checkNotInExistSet(pw, cachedExistSet)) {
-      showGateError('Mật khẩu này đã tồn tại trong tệp "exist" (đã được sử dụng) nên không hợp lệ.');
+      showGateError('Mật khẩu này đã được sử dụng nên không hợp lệ.');
       return;
     }
 
