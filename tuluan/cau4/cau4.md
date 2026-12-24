@@ -1,0 +1,1 @@
+Tạo bảng "Lịch hoạt động CLB thể thao" như trên:
